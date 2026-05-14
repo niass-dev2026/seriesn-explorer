@@ -1,0 +1,169 @@
+[
+  {
+    "id": 1,
+    "titre": "Dinama Nekh",
+    "genre": ["Drame", "Famille"],
+    "chaine": "RTS1",
+    "annee": 2015,
+    "saisons": 3,
+    "note": 4.5,
+    "synopsis": "Une série familiale sénégalaise pleine d’émotions.",
+    "image": "https://picsum.photos/seed/dinamanekh/300/450",
+    "acteurs": ["Rokhaya Niang", "Pape Sow"],
+    "enCours": true
+  },
+
+  {
+    "id": 2,
+    "titre": "Pod et Marichou",
+    "genre": ["Romance", "Comédie"],
+    "chaine": "2STV",
+    "annee": 2016,
+    "saisons": 4,
+    "note": 4.7,
+    "synopsis": "Les aventures sentimentales de Pod et Marichou.",
+    "image": "https://picsum.photos/seed/podmarichou/300/450",
+    "acteurs": ["Pod", "Marichu", "Eva"],
+    "enCours": false
+  },
+
+  {
+    "id": 3,
+    "titre": "Wiri Wiri",
+    "genre": ["Comédie"],
+    "chaine": "RDV",
+    "annee": 2017,
+    "saisons": 5,
+    "note": 4.3,
+    "synopsis": "Une comédie populaire sénégalaise.",
+    "image": "https://picsum.photos/seed/wiri Wiri/300/450",
+    "acteurs": ["Samba", "Kiné"],
+    "enCours": true
+  },
+
+  {
+    "id": 4,
+    "titre": "Maitresse d'un homme marie",
+    "genre": ["Comédie, Amour, Romance"],
+    "chaine": "TFM",
+    "annee": 2018,
+    "saisons": 2,
+    "note": 4.4,
+    "synopsis": "Un amour inconditionnel.",
+    "image": "https://picsum.photos/seed/Maitresse d'un homme marie/300/450",
+    "acteurs": ["Mareme Dial", "Pierre Goudiaby"],
+    "enCours": false
+  },
+
+  {
+    "id": 5,
+    "titre": "Idoles",
+    "genre": ["Comédie, Jalousie, Envoiement"],
+    "chaine": "Sen Tv",
+    "annee": 2019,
+    "saisons": 2,
+    "note": 4.1,
+    "synopsis": "Une jalousie totale.",
+    "image": "https://picsum.photos/seed/Idoles/300/450",
+    "acteurs": ["Abdou", "Kadi"],
+    "enCours": false
+  },
+
+  {
+    "id": 6,
+    "titre": "Bout de bois",
+    "genre": ["Comédie, Enseignement"],
+    "chaine": "2STV",
+    "annee": 2016,
+    "saisons": 1,
+    "note": 4.7,
+    "synopsis": "Meilleure de sa génération.",
+    "image": "https://picsum.photos/seed/Bout de bois/300/450",
+    "acteurs": ["Karim", "Codou"],
+    "enCours": true
+  },
+
+  {
+    "id": 7,
+    "titre": "Une famille senegalaise",
+    "genre": ["Comédie, Enseignement"],
+    "chaine": "SEN TV",
+    "annee": 2014,
+    "saisons": 5,
+    "note": 4.5,
+    "synopsis": "Jalousie, Maraboutage, Méchanteté.",
+    "image": "https://picsum.photos/seed/Une famille senegalaise/300/450",
+    "acteurs": ["Mar Diop", "Mariètou", "Sokhna Bator"],
+    "enCours": true
+  },
+
+  {
+    "id": 8,
+    "titre": "Karma",
+    "genre": ["Meurtre", "Enseignement"],
+    "chaine": "TFM",
+    "annee": 2020,
+    "saisons": 2,
+    "note": 4.5,
+    "synopsis": "Enseignement sur le bien fait",
+    "image": "https://picsum.photos/seed/Karma/300/450",
+    "acteurs": ["Amy Léa", "Ndèye Marie", "Sokhna Bator"],
+    "enCours": true
+  },
+
+  {
+    "id": 9,
+    "titre": "Mbettel",
+    "genre": ["Trahison", "Surprise"],
+    "chaine": "TFM",
+    "annee": 2021,
+    "saisons": 2,
+    "note": 4.5,
+    "synopsis": "Affaire de catsh",
+    "image": "https://picsum.photos/seed/Mbettel/300/450",
+    "acteurs": ["Eladji Guèye", "Douma Thiam", "Dieynaba Tall"],
+    "enCours": true
+  },
+
+  {
+    "id": 10,
+    "titre": "El Hadj Ndiaye ",
+    "genre": ["Enseignement tradition"],
+    "chaine": "TFM",
+    "annee": 2013,
+    "saisons": 2,
+    "note": 4.1,
+    "synopsis": "Enseigner",
+    "image": "https://picsum.photos/seed/El Hadj Ndiaye/300/450",
+    "acteurs": ["ElHadji Ndiaye"],
+    "enCours": true
+  },
+
+  {
+    "id": 11,
+    "titre": "Maitres des eaux",
+    "genre": ["Enseignement tradition"],
+    "chaine": "Canal+",
+    "annee": 2022,
+    "saisons": 1,
+    "note": 4.2,
+    "synopsis": "Les eaux",
+    "image": "https://picsum.photos/seed/Maitres des eaux/300/450",
+    "acteurs": ["Ma Codou"],
+    "enCours": true
+  },
+
+  {
+    "id": 12,
+    "titre": "Lingeer",
+    "genre": ["Enseignement, tradition"],
+    "chaine": "RTS1",
+    "annee": 2019,
+    "saisons": 1,
+    "note": 4.3,
+    "synopsis": "Nos Dames",
+    "image": "https://picsum.photos/seed/Lingeer/300/450",
+    "acteurs": ["Ma Codou"],
+    "enCours": true
+  }
+]
